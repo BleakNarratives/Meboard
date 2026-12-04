@@ -224,10 +224,12 @@ export default function Landing() {
                   <h3 className="mt-4 font-display text-xl tracking-tight">
                     {step.title}
                   </h3>
-                  <ScrollWords
-                    className="mt-2 text-sm leading-6 text-muted-foreground"
-                    text={step.body}
-                  />
+                  {/* Card copy is read, not performed: the ink reveal left
+                      these three paragraphs sitting half-drawn whenever the
+                      card passed quickly, which read as broken type. */}
+                  <p className="mt-2 text-sm leading-6 text-muted-foreground">
+                    {step.body}
+                  </p>
                 </motion.li>
               ))}
             </ol>
