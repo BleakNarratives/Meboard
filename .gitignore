@@ -10,10 +10,20 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+
+# Local environment. `VITE_CONVEX_URL` is harmless, a deploy key is not — keep
+the whole file out and hand-place what a teammate needs in `.env.example`.
+.env
+.env.*
+!.env.example
 # the latch CLI bundle: a build output, but not one vite owns — `vite build`
 # empties dist/ and would take the installed CLI with it
 dist-latch
 *.local
+
+# Working screenshots, storyboard frame dumps and scratch renders. Rebuildable:
+# `public/demo/README.md` says how. The cuts that ship live in public/demo/.
+artifacts
 
 # Editor directories and files
 .vscode/*
