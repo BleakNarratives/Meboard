@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Link } from "react-router";
 import { motion } from "framer-motion";
 import {
@@ -57,6 +58,15 @@ export default function Landing() {
   const { isAuthenticated } = useAuth();
   const primaryTo = isAuthenticated ? "/dashboard" : "/live";
   const primaryLabel = isAuthenticated ? "Open dashboard" : "Start a live board";
+
+  // Glide only here: the "See how a session runs" jump is the one thing on the
+  // site that should take time, because the headings it passes are animating.
+  // The app's own pages do their own scrolling and keep the browser default.
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.add("smooth-scroll");
+    return () => root.classList.remove("smooth-scroll");
+  }, []);
 
   return (
     <div className="min-h-screen bg-background text-foreground">
