@@ -171,9 +171,13 @@
  * section in one frame, so the headings below played while they were still
  * off-screen and you arrived at the finished state. Gliding lets the travel
  * itself be the time in which they animate.
+ *
+ * Scoped: Landing.tsx puts this class on <html> while the landing page is
+ * mounted and takes it off on the way out, so the dashboard, live board and
+ * their own scroll containers keep the browser default.
  */
 @media (prefers-reduced-motion: no-preference) {
-  html {
+  html.smooth-scroll {
     scroll-behavior: smooth;
   }
 }
