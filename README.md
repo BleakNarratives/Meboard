@@ -309,3 +309,5 @@ A shit-talking expansive user keypad and interfacing project directory turd merg
 - `POST /accept {"raw": "...", "chosen": "..."}` logs the choice and any real typo.
 - `scripts/start_suggest.sh [port]` starts it, `scripts/start_suggest.sh stop` stops it.
 - `scripts/export_lexicon.py` regenerates `src/lib/keyboard/lexicon.personal.ts` from the index.
+- [shit_talk_core/loomy.py]: Loomy personality engine (snarks & poems).
+- [turd_merger/loom_weaver.py]: Code-city weaver logic for codebase assembly.
