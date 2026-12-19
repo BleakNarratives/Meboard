@@ -119,6 +119,11 @@ These block real work. Answer them before asking for the next slice.
 - [ ] **[agent]** Parse `scripts/install-latch.ps1` with the PowerShell parser.
 - [ ] **[agent]** GRIMOIRE sidecar adapter (callable, no argv).
 - [ ] **[agent]** Boot persistence: `systemd --user`, LaunchAgent, `Termux:Boot`.
+- [ ] **[agent]** Land the demo reel. `public/demo/README.md` describes six
+      panels plus a 1.2 MB join, cut by `storyboard.html`, but only the write-up,
+      the cut list and `paving.mp4` reached the branch: the sandbox that drew the
+      rest has no git remote, and the commit path it does have drops a payload
+      that size. Commit from a machine with a real remote, or re-cut smaller.
 - [ ] **[agent]** Unify the two six-character code systems (`/live` join codes
       and pairing codes are the same primitive).
 
