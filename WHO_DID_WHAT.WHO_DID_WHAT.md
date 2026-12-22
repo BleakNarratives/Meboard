@@ -173,12 +173,12 @@ still sitting uncommitted on the tablet.
 | `c7e4df5` | Environments matrix — Termux verified with its limits, Crostini expected, Windows and macOS untested, two placeholders |
 | `f532542` | `fix/incidental` cut from `main` with only the five unrelated fixes → PR #2 |
 | `54fcddd` | hidden `latch ghost`, typechecked on the runner before it landed |
-| `b8125ee` | `TODO.md` §0 closed and §8 added: every caveat written down instead of said out loud |
+| `b8125ee` | the private task list (bleak-audit) §0 closed and §8 added: every caveat written down instead of said out loud |
 | `f73e551` | `STANK.md`, filed by how much evidence stands behind each claim |
 
 **Read, not just written.** `src/convex/auth.config.ts`, `src/convex/auth.ts`,
 `src/convex/auth/emailOtp.ts`, `src/latch/cli.ts` in full,
-`MEBOARD_START_HERE.md`, `MRD.txt`, `TODO.md`, this file, and the commit and
+`MEBOARD_START_HERE.md`, `MRD.txt`, the private task list (bleak-audit), this file, and the commit and
 pull-request metadata throughout.
 
 **Where the agent was wrong, on the record:**

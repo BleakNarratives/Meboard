@@ -86,7 +86,7 @@ behaviour. Constants: `GOOD_TOKEN = "a".repeat(48)`, `GOOD_CODE = "4K7Q2M"`.
 
 **3.2 `4K7Q2M` is hardcoded across help text and docs.** It is an example and
 it is labelled as one, but it appears in `cli.ts`, `MEBOARD_START_HERE.md`,
-`MRD.txt` and `TODO.md`. Somebody will eventually paste it and wonder why it
+`MRD.txt` and the private task list (bleak-audit). Somebody will eventually paste it and wonder why it
 fails.
 
 **3.3 `http://localhost:5173` is baked into the onboarding** as the `SITE_URL`

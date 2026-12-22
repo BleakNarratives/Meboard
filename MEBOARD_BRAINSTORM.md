@@ -3,7 +3,7 @@
 Not a spec. A list of things worth doing, in the order I would do them, with the
 reason each one is worth the time. Anything blocked on a decision is marked.
 
-Actionable items move to `TODO.md` (the queue), `QRD.md` §11.5 (agent work) and
+Actionable items move to the private task list (bleak-audit) (the queue), `QRD.md` §11.5 (agent work) and
 `MRD.txt` (rigging). This file keeps the reasoning and the ideas.
 
 ---

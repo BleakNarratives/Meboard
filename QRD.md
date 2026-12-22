@@ -420,13 +420,13 @@ exempt.
 
 | Item | Status | Where it is tracked |
 | --- | --- | --- |
-| Latch has never been deployed; no real enrolment has happened | open | `TODO.md` §0 |
-| `/devices` never rendered for a human | open | `TODO.md` §2 |
-| Device tokens never expire — they live until revoked, and `~/.latch/config.json` travels in any home-directory backup | open | `TODO.md` §5 |
-| `install-latch.ps1` unparsed; the `.cmd` shim claim untested | open | `TODO.md` §3 |
-| No boot persistence — a rebooted machine stops reporting | open | `TODO.md` §5 |
-| Two separate six-character code systems (`/live` join, Latch pairing) that will drift | open | `TODO.md` §5 |
-| Phantom-tap definition unresolved | blocked | `TODO.md` §4 |
+| Latch has never been deployed; no real enrolment has happened | open | the private task list (bleak-audit) §0 |
+| `/devices` never rendered for a human | open | the private task list (bleak-audit) §2 |
+| Device tokens never expire — they live until revoked, and `~/.latch/config.json` travels in any home-directory backup | open | the private task list (bleak-audit) §5 |
+| `install-latch.ps1` unparsed; the `.cmd` shim claim untested | open | the private task list (bleak-audit) §3 |
+| No boot persistence — a rebooted machine stops reporting | open | the private task list (bleak-audit) §5 |
+| Two separate six-character code systems (`/live` join, Latch pairing) that will drift | open | the private task list (bleak-audit) §5 |
+| Phantom-tap definition unresolved | blocked | the private task list (bleak-audit) §4 |
 
 ## 11.5 Delegated work (agent-takeable)
 
